@@ -49,6 +49,11 @@ header.wrap{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%
 .hero::after{content:"";position:absolute;right:clamp(.5rem,3vw,3rem);bottom:clamp(1rem,5vh,4rem);width:min(50vw,760px);max-height:76%;aspect-ratio:1550/1077;background:url(/art/lighthouse.webp) center/contain no-repeat;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse closest-side,#000 64%,transparent 100%);pointer-events:none;z-index:-1}
 .hero-text{padding-bottom:clamp(3rem,12vh,8rem)}
 @media(max-width:750px){.hero{align-items:start}.hero-text{padding-top:clamp(5.5rem,17svh,10rem);padding-bottom:0}.hero::after{width:min(87vw,560px);max-height:43%;bottom:2svh}}
+
+/* Trace the painted scene so the original ink, hills and water appear as a cutout. */
+.hero{overflow:hidden}
+.hero::after{mask-image:none;clip-path:polygon(8.39% 43.08%,18.58% 40.58%,19.16% 35.47%,19.48% 28.41%,19.68% 22.84%,20.65% 21.08%,21.81% 21.82%,21.35% 40.67%,28.45% 39.83%,39.81% 39.18%,39.42% 35.56%,41.87% 34.26%,44.45% 35.10%,45.55% 38.53%,46.39% 27.58%,48.58% 26.46%,48.13% 23.03%,49.94% 20.52%,50.65% 17.92%,51.10% 16.71%,52.19% 16.62%,53.23% 17.64%,52.65% 20.43%,55.10% 21.82%,55.23% 26.74%,57.55% 27.76%,58.00% 40.85%,61.35% 37.33%,63.74% 36.12%,66.71% 34.82%,69.87% 32.78%,71.61% 30.64%,75.10% 29.53%,78.65% 27.21%,81.23% 25.72%,84.32% 23.49%,87.55% 21.54%,91.48% 19.03%,91.94% 22.75%,90.58% 30.64%,88.97% 37.05%,86.39% 42.25%,89.35% 46.61%,89.35% 49.12%,86.77% 51.07%,85.16% 56.36%,83.03% 58.50%,83.55% 64.90%,91.16% 67.04%,91.23% 69.27%,84.65% 69.17%,82.58% 72.24%,83.23% 76.32%,85.48% 81.43%,83.35% 83.29%,76.13% 84.22%,74.00% 86.63%,63.10% 86.72%,60.13% 84.87%,56.06% 86.44%,41.61% 87.37%,24.77% 87.37%,11.94% 87.09%,9.23% 85.24%,10.77% 82.92%,9.87% 80.13%,11.35% 76.88%,8.26% 75.30%,9.03% 72.79%,11.87% 69.08%,10.06% 65.92%,11.16% 62.40%,9.03% 59.15%,8.52% 55.52%,9.68% 50.32%,8.65% 47.26%);width:min(59vw,880px);height:auto;max-height:none;background-size:100% 100%;right:-3vw;bottom:-4vw}
+@media(max-width:750px){.hero::after{width:min(103vw,600px,67svh);right:-7vw;bottom:-4vw}}
 </style>
 </head>
 <body>
