@@ -1,145 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Complete</title>
-    <link rel="icon" type="image/x-icon" href="/imgs/favicon.PNG">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.min.js" integrity="sha384-IDwe1+LCz02ROU9k972gdyvl+AESN10+x7tBKgc9I5HFtuNz0wWnPclzo6p9vxnk" crossorigin="anonymous"></script>
-    <link rel="stylesheet" type="text/css" href="style.css"/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A small portfolio of watercolour and ink by Ivan Y.">
+<title>Ivan Y. — Watercolour &amp; Ink</title>
+<style>
+:root{--paper:#f2eee4;--ink:#252923;--red:#8d3b2e;--green:#243c35}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.6 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:3px solid #b66440;outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 2.5rem));margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+header strong{font:1.5rem Georgia,serif}nav{display:flex;gap:1.2rem}
+.hero{min-height:clamp(420px,70vw,690px);display:grid;align-items:end;background:#dce4dc url(/art/lighthouse.webp) center 55%/cover no-repeat;isolation:isolate;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f2eee4 1%,#f2eee4e8 24%,#f2eee426 75%);z-index:-1}
+.hero-text{padding:clamp(2rem,8vw,7rem) 0}
+.label{font: .88rem/1.4 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+h1,h2{font:400 clamp(3.4rem,10vw,9rem)/.9 Georgia,serif;letter-spacing:-.065em;margin:.2em 0}h2{font-size:clamp(2.7rem,6vw,5.2rem)}
+.hero p:not(.label){max-width:30ch;margin-block:1.4rem}.work{padding:clamp(3rem,8vw,7rem) 0}
+.gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1rem,3vw,2.5rem);align-items:center;margin-top:2rem}
+figure{margin:0;grid-column:span 4}.wide{grid-column:span 7}.narrow{grid-column:span 5}.gallery img{width:100%;height:auto;display:block;box-shadow:0 10px 24px #392c231c}
+figure a{display:block}figure a:hover img{outline:1px solid var(--red);outline-offset:5px}
+figcaption{font:1.07rem Georgia,serif;padding-top:.8rem}.contact{background:var(--green);color:#faf6ea;padding:clamp(3rem,8vw,6rem) 0}.contact a{overflow-wrap:anywhere;font-weight:650}
+footer{padding:1.25rem 0;font-size:.9rem}
+@media(max-width:650px){.hero{background-position:60% center}.hero:before{background:linear-gradient(0deg,#f2eee4 3%,#f2eee4dc 27%,#f2eee400 72%)}figure,.wide,.narrow{grid-column:span 6}.gallery figure:first-child{grid-column:span 12}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="row">
-                <div class="col-6">
-                    <div class="logo">
-                        <h2><a href="#"><span>c</span>omplete</a></h2>
-                    </div>
-                </div>
-                <div class="col-6">
-                    <div class="socials">
-                        <a href="https://github.com/ivanyemelianov/"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <section class="main">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="descr">
-                        <p>A not so personal space where I document my journey into game engine development and other coding adventures. From project progress to handy code snippets, this blog is a collection of lessons learned, challenges tackled, and ideas brought to life. Whether it's building tools, solving puzzles, or experimenting with new techniques, this is where I track my growth and share insights along the way.</p>
-                    </div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-8 order-2 order-sm-1">
-                    <h3 class="column-title">All Game</h3>
-                    <!--
-                    <div class="post">
-                        <h1 class="post-title"><a href="#">Post filters for WordPress</a></h1>
-                        <p class="post-date">2022-10-18</p>
-                        <p>This is the first and trial post</p>
-                        <div class="tags"><div class="tag">PHP</div></div>
-                    </div>
-                    <div class="post">
-                        <h1 class="post-title"><a href="#">Multistep Form</a></h1>
-                        <p class="post-date">2022-10-18</p>
-                        <p>This is the first and trial post</p>
-                        <div class="tags"><div class="tag">JavaScript</div><div class="tag">CSS</div></div>
-                    </div>
-                    -->
-                    <div class="post main-post">
-                        
-                        <h1 class="post-title"><a href="/gameengine/up_and_running.html">Up & Running</a></h1>
-                        <p class="post-date">2025-03-23</p>
-                        <p>Getting started with SDL3: from downloading and setting it up to running the first test program. A simple guide to kick off my game engine journey.</p>
-                    </div>
-                   
-
-                    <h3 class="column-title learning-title">Learning Projects</h3>
-
-                    <div class="post">
-                        <hr>
-                        <h1 class="post-title"><a href="/posts/tttcpp.html">Tic-Tac-Toe with AI (C++)</a></h1>
-                        <p class="post-date">2021-05-27</p>
-                        <p>Console Tic-Tac-Toe game with AI made in C++.</p>
-                        <div class="tags"><div class="tag">C++</div></div>
-                    </div>
-                    <div class="post">
-                        <hr>
-                        <h1 class="post-title"><a href="/posts/tttpy.html">Tic-Tac-Toe with AI (Python)</a></h1>
-                        <p class="post-date">2021-02-13</p>
-                        <p>Console Tic-Tac-Toe game with AI made in Python.</p>
-                        <div class="tags"><div class="tag">Python</div></div>
-                    </div>
-                </div>
-                <div class="col-12 col-sm-6 col-md-4 order-1 order-sm-2">
-                    <h3 class="column-title">Tech Stack</h3>
-                    <div class="stacks">
-                        <p>Front-End:</p>
-                        <div class="tag">HTML</div>
-                        <div class="tag">CSS</div>
-                        <div class="tag">FlexBox</div>
-                        <div class="tag">CSS Grid</div>
-                        <div class="tag">Bootstrap</div>
-                        <div class="tag">JavaScript</div>
-                        <div class="tag">Vue.js</div>
-                        <p>Back-End:</p>
-                        <div class="tag">Python</div>
-                        <div class="tag">Django</div>
-                        <div class="tag">Django Rest Framework</div>
-                        <p>Mobile:</p>
-                        <div class="tag">Flutter</div>
-                        <p>Game Dev:</p>
-                        <div class="tag">C/C++</div>
-                        <div class="tag">SDL2</div>
-                    </div>
-                    <h3 class="column-title">Library</h3>
-                    <div class="courses">
-                        <ul>
-                            <li><a href="/courses/javascriptcourse.html">JavaScript</a></li>
-                            <li><a href="/courses/cppcourse.html">C++</a></li>
-                            <li><a href="#">Python</a></li>
-                        </ul>
-                    </div> 
-                    <h3 class="column-title">Other (WIP area)</h3>
-                    <div class="courses">
-                        <ul>
-                            <li><a href="/words/words.html">Words</a></li>
-                            <li><a href="/fourwords/main.html">Four French Words</a></li>
-                            <li><a href="/fourwordsviet/main.html">Four Viet Words</a></li>
-                            <li><a href="/fourwordsengtoviet/nouns/fourwords.html">Four English Words</a></li>
-                            <li><a href="/fourwordsspanish/fourwords.html">Four Spanish Words</a></li>
-                            <li><a href="/connectverbsspanish/verbs.html">Spanish verbs</a></li>
-                            <li><a href="/connectverbsfrench/verbs.html">French verbs</a></li>
-                            <li><a href="/fourwords/sentences.html">Sentences</a></li>
-                            <li><a href="stories/spanish_story.html">Spanish story</a></li>
-                            <li><a href="stories/french_story.html">French story</a></li>
-                            <li><a href="/huong/index.html">Huong</a></li>
-                            <li><a href="/ngan/index.html">Ngan</a></li>
-                            <li><a href="/valentyn/index.html">Valentyn</a></li>
-                            <li><a href="/Spanish/fourwords/fourwords.html">Spanish</a></li>
-                            <!--<li><a href="/everyday/everyday.html">Everyday</a></li>-->
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="copyright">
-            <p>Complete | 2022</p>
-        </div>     
-    </footer>
-    
+<header class="wrap"><strong>Ivan Y.</strong><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="title"><div class="wrap hero-text"><p class="label">Watercolour &amp; ink</p><h1 id="title">Ivan Y.</h1><p>Coastal scenes, neighbourhood sketches, and studies from nature.</p><a href="#work">See selected work</a></div></section>
+<section class="wrap work" id="work"><h2>Selected work</h2>
+<div class="gallery">
+<figure class="wide"><a href="/art/lighthouse.webp"><img src="/art/lighthouse.webp" alt="Red and white lighthouse overlooking a rocky shore" loading="lazy"></a><figcaption>Lighthouse</figcaption></figure>
+<figure class="narrow"><a href="/art/hydrant.webp"><img src="/art/hydrant.webp" alt="Hydrant with red caps beside a wooden fence and bare branches" loading="lazy"></a><figcaption>Neighbourhood hydrant</figcaption></figure>
+<figure><a href="/art/gull.webp"><img src="/art/gull.webp" alt="Gull perched on a wooden piling" loading="lazy"></a><figcaption>Gull on a piling</figcaption></figure>
+<figure><a href="/art/blossom.webp"><img src="/art/blossom.webp" alt="Pink blossom on a tall stem" loading="lazy"></a><figcaption>Pink blossom</figcaption></figure>
+<figure><a href="/art/cottage.webp"><img src="/art/cottage.webp" alt="A small building with a steep roof and garden" loading="lazy"></a><figcaption>The cottage</figcaption></figure>
+<figure class="wide"><a href="/art/dog.webp"><img src="/art/dog.webp" alt="White dog with a curled tail against a blue-grey wash" loading="lazy"></a><figcaption>White dog</figcaption></figure>
+<figure class="narrow"><a href="/art/stems.webp"><img src="/art/stems.webp" alt="Ink study of clustered flowers against a grey wash" loading="lazy"></a><figcaption>Botanical study</figcaption></figure>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><h2>Let’s talk art.</h2><p>Have a question about a piece? I’d love to hear from you.</p><a href="mailto:ivan.emelyanov.94@gmail.com">ivan.emelyanov.94@gmail.com</a></div></section>
+</main>
+<footer class="wrap">Artwork by Ivan Y.</footer>
 </body>
 </html>
