@@ -12,8 +12,7 @@ a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:3px solid #b
 .wrap{width:min(1120px,calc(100% - 2.5rem));margin:auto}
 header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
 header strong{font:1.5rem Georgia,serif}nav{display:flex;gap:1.2rem}
-.hero{min-height:clamp(420px,70vw,690px);display:grid;align-items:end;background:#dce4dc url(/art/lighthouse.webp) center 55%/cover no-repeat;isolation:isolate;position:relative}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f2eee4 1%,#f2eee4e8 24%,#f2eee426 75%);z-index:-1}
+.hero{min-height:clamp(420px,70vw,690px);display:grid;align-items:end;background:transparent}
 .hero-text{padding:clamp(2rem,8vw,7rem) 0}
 .label{font: .88rem/1.4 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
 h1,h2{font:400 clamp(3.4rem,10vw,9rem)/.9 Georgia,serif;letter-spacing:-.065em;margin:.2em 0}h2{font-size:clamp(2.7rem,6vw,5.2rem)}
@@ -23,7 +22,7 @@ figure{margin:0;grid-column:span 4}.wide{grid-column:span 7}.narrow{grid-column:
 figure a{display:block}figure a:hover img{outline:1px solid var(--red);outline-offset:5px}
 figcaption{font:1.07rem Georgia,serif;padding-top:.8rem}.contact{background:var(--green);color:#faf6ea;padding:clamp(3rem,8vw,6rem) 0}.contact a{overflow-wrap:anywhere;font-weight:650}
 footer{padding:1.25rem 0;font-size:.9rem}
-@media(max-width:650px){.hero{background-position:60% center}.hero:before{background:linear-gradient(0deg,#f2eee4 3%,#f2eee4dc 27%,#f2eee400 72%)}figure,.wide,.narrow{grid-column:span 6}.gallery figure:first-child{grid-column:span 12}}
+@media(max-width:650px){figure,.wide,.narrow{grid-column:span 6}.gallery figure:first-child{grid-column:span 12}}
 </style>
 </head>
 <body>
