@@ -42,6 +42,13 @@ header.wrap{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%
 @media(max-width:360px){.gallery{columns:1}}
 @media(hover:none){.gallery figcaption{opacity:1}}
 @media(prefers-reduced-motion:reduce){.gallery figcaption{transition:none}}
+
+/* Blend the scan's paper into the page while keeping the original painting. */
+.hero{background:none}
+.hero::before{display:none}
+.hero::after{content:"";position:absolute;right:clamp(.5rem,3vw,3rem);bottom:clamp(1rem,5vh,4rem);width:min(50vw,760px);max-height:76%;aspect-ratio:1550/1077;background:url(/art/lighthouse.webp) center/contain no-repeat;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse closest-side,#000 64%,transparent 100%);pointer-events:none;z-index:-1}
+.hero-text{padding-bottom:clamp(3rem,12vh,8rem)}
+@media(max-width:750px){.hero{align-items:start}.hero-text{padding-top:clamp(5.5rem,17svh,10rem);padding-bottom:0}.hero::after{width:min(87vw,560px);max-height:43%;bottom:2svh}}
 </style>
 </head>
 <body>
