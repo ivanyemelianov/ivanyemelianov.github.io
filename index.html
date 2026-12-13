@@ -12,7 +12,7 @@ a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:3px solid #b
 .wrap{width:min(1120px,calc(100% - 2.5rem));margin:auto}
 header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
 header strong{font:1.5rem Georgia,serif}nav{display:flex;gap:1.2rem}
-.hero{min-height:clamp(420px,70vw,690px);display:grid;align-items:end;background:transparent}
+.hero{min-height:100vh;min-height:100svh;display:grid;align-items:end;background:transparent}
 .hero-text{padding:clamp(2rem,8vw,7rem) 0}
 .label{font: .88rem/1.4 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
 h1,h2{font:400 clamp(3.4rem,10vw,9rem)/.9 Georgia,serif;letter-spacing:-.065em;margin:.2em 0}h2{font-size:clamp(2.7rem,6vw,5.2rem)}
@@ -30,8 +30,8 @@ header.wrap{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#f2eee4e6 0%,#f2eee400 22%),linear-gradient(90deg,#f2eee4 1%,#f2eee4e8 24%,#f2eee426 75%)}
 .hero-text{padding-top:max(5rem,8vw)}
 /* Pack the native image ratios into flush columns. */
-.gallery{display:block;columns:3;column-gap:0;overflow:hidden}
-.gallery figure{display:inline-block;width:100%;vertical-align:top;break-inside:avoid;position:relative}
+.gallery{display:block;columns:3;column-gap:clamp(6px,1vw,12px);overflow:hidden}
+.gallery figure{display:inline-block;width:100%;margin-bottom:clamp(6px,1vw,12px);vertical-align:top;break-inside:avoid;position:relative}
 .gallery img{box-shadow:none}
 .gallery figure a{position:relative;overflow:hidden}
 .gallery figure a:focus-visible{outline-offset:-5px;z-index:1}
