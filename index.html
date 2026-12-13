@@ -23,6 +23,25 @@ figure a{display:block}figure a:hover img{outline:1px solid var(--red);outline-o
 figcaption{font:1.07rem Georgia,serif;padding-top:.8rem}.contact{background:var(--green);color:#faf6ea;padding:clamp(3rem,8vw,6rem) 0}.contact a{overflow-wrap:anywhere;font-weight:650}
 footer{padding:1.25rem 0;font-size:.9rem}
 @media(max-width:650px){figure,.wide,.narrow{grid-column:span 6}.gallery figure:first-child{grid-column:span 12}}
+
+/* Navigation sits over the painting with no separate background. */
+header.wrap{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%);background:transparent}
+.hero{background:#dce4dc url(/art/lighthouse.webp) center 55%/cover no-repeat;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#f2eee4e6 0%,#f2eee400 22%),linear-gradient(90deg,#f2eee4 1%,#f2eee4e8 24%,#f2eee426 75%)}
+.hero-text{padding-top:max(5rem,8vw)}
+/* Pack the native image ratios into flush columns. */
+.gallery{display:block;columns:3;column-gap:0;overflow:hidden}
+.gallery figure{display:inline-block;width:100%;vertical-align:top;break-inside:avoid;position:relative}
+.gallery img{box-shadow:none}
+.gallery figure a{position:relative;overflow:hidden}
+.gallery figure a:focus-visible{outline-offset:-5px;z-index:1}
+.gallery figure a:hover img{outline:none}
+.gallery figcaption{position:absolute;pointer-events:none;inset:auto 0 0;padding:1.7rem .8rem .55rem;background:linear-gradient(transparent,#17221dcf);color:white;opacity:0;transition:opacity .18s}
+.gallery figure:hover figcaption,.gallery figure:focus-within figcaption{opacity:1}
+@media(max-width:750px){.gallery{columns:2}.hero{background-position:60% center}.hero::before{background:linear-gradient(180deg,#f2eee4eb,transparent 24%),linear-gradient(0deg,#f2eee4 2%,#f2eee4dd 28%,transparent 76%)}}
+@media(max-width:360px){.gallery{columns:1}}
+@media(hover:none){.gallery figcaption{opacity:1}}
+@media(prefers-reduced-motion:reduce){.gallery figcaption{transition:none}}
 </style>
 </head>
 <body>
